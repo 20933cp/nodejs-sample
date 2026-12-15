@@ -1,4 +1,4 @@
-FROM node:16-alpine
+FROM registry.cn-hangzhou.aliyuncs.com/library/node:16-alpine
 WORKDIR /app
 COPY . /app/
 RUN npm install
