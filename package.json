@@ -1,15 +1,11 @@
 {
-  "name": "node-demo",
-  "version": "1.0.0",
-  "scripts": {
-    "start": "node app.js"
-  },
-  "dependencies": {
-    "express": "^4.17.1"
-  },
-  "main": "app.js",
-  "keywords": [],
-  "author": "",
-  "license": "ISC",
-  "description": ""
-}
+    "name": "node-docker-example",
+    "version": "1.0.0",
+    "description": "Node.js Hello World demo for cloud-native application development",
+    "main": "app.js",
+    "scripts": {
+      "start": "node app.js",
+      "test": "node test.js"
+    },
+    "license": "MIT"
+  }
